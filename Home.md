@@ -9,4 +9,4 @@ Op deze pagina leggen wij uit wat wij gedaan hebben tijdens de opdracht van het 
 * [⚒️ Bouwen](https://github.com/Annevd/your-tribe-squad-page/wiki/%E2%9C%85DLC#bouwen)
 * [💻 Testen & Integreren](https://github.com/Annevd/your-tribe-squad-page/wiki/%E2%9C%85DLC#testen--integreren)
 * [👭 Team Canvas](https://github.com/Annevd/your-tribe-squad-page/wiki/%E2%9C%85DLC#onze-team-canvas)
-* [🔥 Kampvuursessie](https://github.com/rileyesther/your-tribe-squad-page/wiki/%F0%9F%94%A5Kampvuursessie)
+* [🔥 Kampvuursessie](https://github.com/Annevd/your-tribe-squad-page/wiki/Kampvuursessie)

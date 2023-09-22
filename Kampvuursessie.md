@@ -15,3 +15,15 @@ Misschien was het beter geweest als we een iets duidelijker stappenplan hadden g
 
 Ons Miro board! --> 
 https://miro.com/app/board/uXjVMm4ddwA=/?share_link_id=836336714365
+
+**Individueel:**
+
+**Wat ging goed?**
+
+Ik heb steeds to do lijsten gemaakt met wat we nog moesten doen. Hoewel het alsnog soms een beetje ongeorganiseerd en chaotisch was, was het voor mezelf in ieder geval een goede steun als ik even geen overzicht meer had. Ik heb veel aan leraren en studenten vragen kunnen stellen en daar ook veel van opgestoken.
+Ook heb ik mij goed kunnen aanpassen aan de werkwijze die wij als team hebben ingezet, zoals een gezamelijke google doc, een takenverdeling, etc.
+
+**Wat kon er beter?**
+
+Soms vond ik het lastig hoe snel we heen en weer gingen tussen ideeën en voor de eerste 3 dagen niet echt tot één idee konden komen. Ik kan nog beter leren om zó samen te werken dat voor iedereen duidelijk is wat het idee is en wat het plan is, nu had ik soms dat ik niet helemaal snapte wat het plan was omdat ik mijn mond niet open trok. Ook wil ik volgende keer nog meer kijken naar de code die mijn teamleden hebben geschreven, en dat ook kunnen begrijpen en uitleggen. Om af te sluiten zou ik voortaan mijn documentatie mooier en beter georganiseerd willen opstellen.
+
